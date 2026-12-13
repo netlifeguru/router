@@ -162,7 +162,7 @@ Example categories include:
 
 Full package documentation, guides, and examples are available at:
 
-[https://netlife.guru/docs/go/router](https://netlife.guru/docs/go/router)
+[https://dev.netlife.guru/docs/go/router](https://dev.netlife.guru/docs/go/router)
 
 API reference is also available on pkg.go.dev:
 
@@ -205,9 +205,9 @@ Please read [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) before contributing or 
 
 ## Author
 
-Created and maintained by [NetLife Guru s.r.o.](https://netlife.guru)
+Created and maintained by [NetLife Guru s.r.o.](https://dev.netlife.guru)
 
-- Documentation: [https://netlife.guru/docs/go/router](https://netlife.guru/docs/go/router)
+- Documentation: [https://dev.netlife.guru/docs/go/router](https://dev.netlife.guru/docs/go/router)
 - GitHub: [https://github.com/netlifeguru](https://github.com/netlifeguru)
 - Contact: [info@netlife.guru](mailto:info@netlife.guru)
 
